@@ -1,0 +1,776 @@
+* {
+   margin: 0;
+   font-family: Arial, sans-serif;
+}
+
+.navbar {
+   background-color: #ffffff;
+   color: black;
+   text-decoration: none;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content:space-evenly;
+   margin-top: 0.5%;
+   border-bottom: 1px #ffffff;
+   box-shadow: 0.4px 0.5px 3px white;
+   position: sticky;
+   top: 0;
+   padding:8px 10px;
+   z-index:901;
+}
+
+.navbar a {
+   color: black;
+   text-decoration: none;
+   font-size: 15px;
+   font-weight: 550;
+}
+
+.navbar button {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap:2px;
+   background-color: navy;
+   color: white;
+   font-size: 15px;
+   font-weight: 560;
+   height: 40px;
+   width: 7%;
+   border-radius: 25px;
+}
+
+.navbar button img {
+   width: 35%;
+   margin-left: -14px;
+}
+
+.block1 {
+   background-color: #f7f9fc;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   padding-bottom: 2%;
+}
+
+.block2 {
+   box-shadow: 1px 1px 3px whitesmoke;
+   background-color: #f7f9fc;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   padding: 0px 130px;
+}
+
+
+.services {
+   background-color: white;
+   padding: 40px;
+   border: 0.1px solid whitesmoke;
+   display: flex;
+   flex-direction: column;
+   border-radius: 15px;
+   width: 60%;
+   height: 20%;
+}
+
+.summary img {
+   padding-left: 25px;
+   width: 80%;
+   height: 98%;
+   margin-top: 1%;
+}
+
+.services h3 {
+   margin-top: -3px;
+   font-size: 22px;
+}
+
+.ServicesContainer {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-top: 40px;
+}
+
+.Servicesicons p {
+   font-weight: lighter;
+}
+
+.Servicesicons:hover {
+   background-color: #fffefe;
+   box-shadow: 10px 8px 15px #cecdcd;
+   border: 0.1px solid #d1d0d0;
+   border-radius: 5px;
+   padding: 20px 20px;
+}
+
+.block3 {
+   background-color: #f7f9fc;
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   padding: 30px 110px;
+
+}
+
+.block3 img {
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   padding: 0px 8px;
+}
+
+.block4 {
+   background-color: #f7f9fc;
+   padding: 30px 50px;
+}
+
+.ThreeImages {
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   margin-top: -25px;
+}
+
+.ThreeImages img {
+   padding: 20px 20px;
+   border-radius: 45px;
+}
+
+.block5 {
+   background-color: #e8f8fd;
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+   padding:20px 110px;
+}
+
+.travelicons {
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   margin: 0px 40px;
+}
+
+.insideicons img {
+   width: 40px;
+   display: flex;
+   flex-direction: row;
+   margin-right: 30px;
+}
+
+.insideicons span {
+   font-size: 13px;
+   font-weight: 550;
+}
+
+.ptravel {
+   width: 10%;
+   margin-right: 50px;
+}
+
+.block6 {
+   background-color: #e8f8fd;
+   padding: 25px 150px;
+}
+
+.whitebox {
+   background-color: white;
+   padding: 20 px 25px;
+   border: 0.6px solid grey;
+   border-radius: 10px;
+}
+
+.part1 {
+   display: flex;
+   flex-direction: row;
+   margin-right: 35px;
+   padding: 25px;
+   margin: 0px 25px;
+
+}
+
+.in4 {
+   display: flex;
+   flex-direction: row;
+   margin-right: 15px;
+}
+
+.in4 input {
+   margin-right: 5px;
+
+}
+
+.in4 p {
+   font-size: 15px;
+
+}
+
+.part2 {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   padding-top: 10px;
+   border-bottom: 1px solid gray;
+   padding-bottom: 20px;
+   margin: 0px 25px;
+}
+
+.part2 h3 {
+   display: flex;
+   align-items: center;
+   gap: 6px;
+   margin-top: 4px;
+
+}
+
+.To {
+   margin-left: 25px;
+}
+
+.border1 {
+   padding-right: 70px;
+   border-right: 1px solid gray
+}
+
+.part2 h3 span img {
+   width: 18px;
+   height: 18px;
+   justify-content: center;
+}
+
+.border2 {
+   padding-right: 70px;
+   border-right: 1px solid gray
+}
+
+.border3 {
+   padding-right: 70px;
+   border-right: 1px solid gray
+}
+
+.border3 h3 {
+   color: #49c2f2;
+}
+
+div button {
+   background: #00baf2;
+   color: #fff;
+   border: none;
+   padding: 12px 22px;
+   border-radius: 6px;
+   cursor: pointer;
+   font-size: 15px;
+   padding-top: 15px;
+}
+
+.part3 {
+   display: flex;
+   flex-direction: row;
+   padding-top: 20px;
+   margin: 0px 25px;
+   margin-bottom: 15px;
+}
+
+.part3 div {
+   margin-right: 30px;
+}
+
+.ExtraSavings {
+   display: flex;
+   flex-direction: column;
+}
+
+.ExtraSavings h3 {
+   color: green;
+   font-size: 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+.ExtraSavings small{
+   font-size: 15px;
+}
+
+.ExtraSavings h3 img {
+   margin-left: -15px;
+}
+
+.ExtraSavings h3 img {
+   width: 20px;
+   height: 18px;
+   margin-right: 5px;
+}
+
+.box1 {
+   background-color: white;
+   border: 1px solid grey;
+   border-radius: 10px;
+   padding: 4px 8px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+
+.box1 small {
+   font-size: 15px;
+}
+
+.box1 h3 {
+   font-size: 16px;
+}
+
+.box2 {
+   background-color: white;
+   border: 1px solid grey;
+   border-radius: 10px;
+   padding: 4px 8px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+
+.box2 small {
+   font-size: 15px;
+}
+
+.box2 h3 {
+   font-size: 16px;
+}
+
+.box3 {
+   background-color: white;
+   border: 1px solid grey;
+   border-radius: 10px;
+   padding: 4px 8px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+}
+
+.box3 small {
+   font-size: 15px;
+}
+
+.box3 h3 {
+   font-size: 16px;
+}
+
+.block7 {
+   background-color: #f7f9fc;
+   padding: 30px 150px;
+
+}
+
+.whiteboard {
+   background-color: white;
+   padding: 30px 90px;
+   display: flex;
+   flex-direction: row;
+   border-radius: 12px;
+}
+
+.paytm {
+   width: 160px;
+   margin-top: 60px;
+}
+
+.leftside {
+   width: 90%;
+}
+
+.leftside h1 {
+   font-size: 50px;
+   margin: 25px 0px;
+}
+
+.leftside h1 span {
+   color: #40baeb;
+   font-size: 50px;
+   margin: 25px 0px;
+}
+
+.leftside p {
+   font-size: 20px;
+   margin: 25px 0px;
+}
+
+.leftsideImages {
+   display: flex;
+   flex-direction: row;
+   margin: 25px 0px;
+}
+
+.leftsideImages img {
+   width: 135px;
+   height: 50px;
+   padding-right: 8px;
+}
+
+.rightside img {
+   width: 100%;
+}
+
+.block8 {
+   background-color: #f7f9fc;
+}
+
+.blueboard {
+   background-color: #3cb9ea;
+   width: 75%;
+   height: 70px;
+   padding: 0.1px;
+   margin: 0px 116px;
+   border-radius: 100px;
+   line-height: 1%;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   margin-left: 230px !important;
+}
+
+.text {
+   color: white;
+   font-weight: 550;
+   font-size: 17px;
+   margin: 35px 70px;
+}
+
+.button {
+   background-color: #60c5ed;
+   font-size: 18px;
+   font-weight: lighter;
+   margin: 10px 50px;
+   padding: 20px 20px;
+   border: 1px solid white;
+   border-radius: 25px;
+   color: white;
+}
+
+.block9 {
+   background-color: #f7f9fc;
+   padding: 100px 150px;
+}
+
+.Cards-contaniner1 {
+   display: flex;
+   flex-direction: row;
+   justify-content: start;
+   margin: 0px 100px;
+}
+
+.leftside9 {
+   background-image: url(https://assetscdn1.paytm.com/images/catalog/view_item/1725638720587.png);
+   width: 58%;
+   height: 800px;
+   margin: auto;
+   border-radius: 20px;
+   background-size: cover;
+   background-position: center;
+   margin-right: 100px;
+   margin-top: -50px;
+   margin-left: -100px !important;
+}
+
+.leftside9 img {
+   width: 35%;
+   margin-top: 35px !important;
+   margin: 0px 20px;
+}
+
+.leftside9 h1 {
+   font-size: 38px;
+   margin: 5px 28px;
+}
+
+.leftside9 h1 span {
+   font-size: 38px;
+   color: #00baf2;
+}
+
+.leftside9 p {
+   font-size: 24px;
+   margin: 20px 27px;
+}
+
+.leftside9 button {
+   width: 150px;
+   height: 45px;
+   margin-bottom: 70px !important;
+   margin: 0px 20px;
+   border: 1px solid navy;
+   color: navy;
+   background-color: white;
+   border-radius: 25px;
+   font-weight: lighter;
+}
+
+.leftside9 button:hover {
+   color: white;
+   background-color: navy;
+   border-radius: 25px;
+   font-weight: lighter;
+}
+
+.banklogos {
+   margin-bottom: -8px !important;
+   margin-left: -15px !important;
+}
+
+.Cards {
+   transform: translateY(-100px);
+   width: 715px !important;
+   height: auto;
+   display: block;
+   margin-left: -60px !important;
+   z-index:900;
+   position: sticky !important;
+}
+
+.Cards-contaniner2 {
+   display: flex;
+   flex-direction: row;
+   justify-content: end;
+   margin: 0px 150px;
+}
+
+.rightside9 {
+   width: 60%;
+   padding: 24px;
+   background: linear-gradient(to bottom, rgba(90, 208, 227, 0.35), transparent 90%) !important;
+   border-radius: 16px;
+   margin-top: -797px;
+   border: 0.5px solid rgb(237, 242, 244);
+   margin-right: -150px !important;
+}
+
+.rightside9 img {
+   width: 23%;
+   margin: 16px 20px;
+}
+
+.rightside9 h1 {
+   font-size: 38px;
+   margin: 0px 20px;
+}
+
+.rightside9 h1 span {
+   margin: 1px 0px;
+   font-size: 41px;
+   color: #00baf2;
+}
+
+.rightside9 p {
+   font-size: 23px;
+   margin: 20px 20px;
+}
+
+.rightside9 button {
+   width: 150px;
+   height: 45px;
+   color: navy;
+   background-color:white;
+   margin: 20px 20px;
+   border-radius: 25px;
+   font-weight: lighter;
+   border: 1px solid navy;
+}
+
+.rightside9 button:hover{
+   position: relative;
+   color:white;
+   background-color:navy;
+}
+
+.family {
+   position: absolute;
+   width: 50% !important;
+   left:45%;
+   top:310%;
+   z-index:100;
+}
+
+.block10 {
+   background-color: #f7f9fc;
+   padding: 30px 150px;
+}
+
+.PaytmMoneyBoard {
+   background-color: white;
+   padding: 25px 50px;
+   display: flex;
+   flex-direction: row;
+   border-radius: 12px;
+}
+
+.PaytmMoney {
+   width: 150px;
+   margin-top: 40px;
+}
+
+.leftside10 {
+   width: 100%;
+}
+
+.leftside10 h1 {
+   font-size: 30px;
+   margin: 25px 0px;
+}
+
+.leftside10 h1 span {
+   color: #40baeb;
+   font-size: 37px;
+   margin: 25px 0px;
+   padding: 0px 0px;
+}
+
+.leftside10 p {
+   font-size: 20px;
+   margin: 25px 0px;
+   font-weight: 500;
+}
+
+.leftside10 button{
+   color:white;
+   background-color: navy;
+   border-radius: 30px;
+   margin: 10px 0px;
+   padding:12px 15px;
+   font-size:16px;
+}
+
+.leftside10 button:hover{
+   border:1px solid navy;
+   color: navy;
+   background-color: white;
+   font-size: 16px;
+   font-weight: lighter;
+}
+
+
+.leftside10 small {
+   font-size: 11px;
+   margin: 25px 0px;
+}
+
+.anchortag {
+   color: #059ff1;
+   padding-left: 3px;
+}
+
+.rightside10 img {
+   width: 100%;
+   margin: 5px 0px;
+}
+
+.block11 {
+   background-color: #f7f9fc;
+   padding: 30px 120px;
+}
+
+.businessboard {
+   background-color: white;
+   padding: 30px 90px;
+   display: flex;
+   flex-direction: row;
+   border-radius: 12px;
+}
+
+.paytmBusiness {
+   width: 120px;
+   margin-top: 60px;
+}
+
+.leftside11 {
+   width: 100%;
+}
+
+.leftside11 h1 {
+   font-size: 45px;
+   margin: 0px 10px;
+}
+
+.leftside11 h1 span {
+   color: #40baeb;
+   font-size: 38px;
+   margin: 25px 0px;
+}
+
+.leftside11 p {
+   font-size: 20px;
+   margin: 25px 0px;
+}
+
+.leftside11 button {
+   background-color: navy;
+   color: white;
+   font-size: 17px;
+   border-radius: 30px;
+   padding: 14px 30px;
+}
+
+.leftside11 button:hover {
+   background-color: white;
+   color: blue;
+   border: 1px solid blue;
+}
+
+.rightside11 img {
+   width: 100%;
+}
+
+#footer {
+   padding: 40px 100px;
+}
+
+.atlast {
+   display: flex;
+   flex-direction: row;
+   margin-top: 30px;
+}
+
+.atlast img {
+   padding-right: 5px;
+   width: 8px;
+}
+
+.atlast h5 {
+   color: gray;
+}
+
+.atlast span {
+   border-bottom: 1px solid grey;
+   flex-grow: 3;
+   margin-right: 10px;
+}
+
+.atlastsocial {
+   margin: 30px 40px 30px 0px;
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.atlastsocial small {
+   color: #3a3a3a;
+}
+
+.social {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.social img,
+small {
+   margin-right: 10px;
+}
